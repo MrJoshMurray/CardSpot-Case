@@ -77,4 +77,4 @@ The `onback` preview shows the case on a Cardputer Zero. For that, convert M5Sta
 
 ## Licence
 
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [LICENSE](LICENSE).
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): free to share and adapt for non-commercial use, with credit, under the same licence. See [LICENSE](LICENSE).
