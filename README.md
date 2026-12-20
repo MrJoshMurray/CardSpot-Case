@@ -10,9 +10,11 @@ with two LEGO Technic pins.
 
 ## What it fits
 
-- **Hat:** BI7JTA duplex MMDVM_HS hat, Ver 2.0, with the 0.96" OLED (Pi Zero footprint, 65 x 30 mm)
-- **Carrier:** a 65 x 30 mm Pi Zero-footprint carrier board with an ESP32-S3 SuperMini. Its USB-C sits on a long
-  edge, near the middle, and it joins the hat with 2x5 headers
+- **Hat:** [BI7JTA duplex MMDVM_HS hat](https://www.bi7jta.org/shop/duplex-mini-hotspot-board-with-ceramic-antenna-84#attr=174,121),
+  Ver 2.0, with the 0.96" OLED (Pi Zero footprint, 65 x 30 mm)
+- **Carrier:** [mmdvm_hs_hat_bluetooth](https://github.com/marrold/mmdvm_hs_hat_bluetooth), 65 x 30 mm, with an
+  ESP32-S3 SuperMini running the [ESP32-S3-BRIDGE](https://github.com/MrJoshMurray/ESP32-S3-BRIDGE) firmware. Its
+  USB-C sits on a long edge, near the middle, and it joins the hat with 2x5 headers
 - **Host:** M5Stack Cardputer Zero (optional: without the mount it's a standalone case)
 
 The heights were measured with calipers on the build it was designed for:
